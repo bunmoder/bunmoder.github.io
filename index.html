@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SIGNALIS Terminal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Boot Screen Overlay -->
+    <div class="boot-screen" id="bootScreen">
+        <div class="boot-content" id="bootContent">
+            <div class="boot-logo">
+                <pre class="ascii-logo">
+ ▄▄▄▄▄▄▄▄▄▄▄  ▄▄▄▄▄▄▄▄▄▄▄  ▄▄▄▄▄▄▄▄▄▄▄  ▄▄        ▄
+▐░░░░░░░░░░░▌▐░░░░░░░░░░░▌▐░░░░░░░░░░░▌▐░░▌      ▐░▌
+▐░█▀▀▀▀▀▀▀█░▌▐░█▀▀▀▀▀▀▀▀▀ ▐░█▀▀▀▀▀▀▀█░▌▐░▌░▌     ▐░▌
+▐░▌       ▐░▌▐░▌          ▐░▌       ▐░▌▐░▌▐░▌    ▐░▌
+▐░█▄▄▄▄▄▄▄█░▌▐░█▄▄▄▄▄▄▄▄▄ ▐░▌       ▐░▌▐░▌ ▐░▌   ▐░▌
+▐░░░░░░░░░░░▌▐░░░░░░░░░░░▌▐░▌       ▐░▌▐░▌  ▐░▌  ▐░▌
+▐░█▀▀▀▀▀▀▀█░▌▐░█▀▀▀▀▀▀▀▀▀ ▐░▌       ▐░▌▐░▌   ▐░▌ ▐░▌
+▐░▌       ▐░▌▐░▌          ▐░▌       ▐░▌▐░▌    ▐░▌▐░▌
+▐░▌       ▐░▌▐░█▄▄▄▄▄▄▄▄▄ ▐░█▄▄▄▄▄▄▄█░▌▐░▌     ▐░▐░▌
+▐░▌       ▐░▌▐░░░░░░░░░░░▌▐░░░░░░░░░░░▌▐░▌      ▐░░▌
+ ▀         ▀  ▀▀▀▀▀▀▀▀▀▀▀  ▀▀▀▀▀▀▀▀▀▀▀  ▀        ▀▀
+                </pre>
+            </div>
+            <div class="boot-text" id="bootText"></div>
+            <div class="boot-progress">
+                <div class="progress-bar" id="progressBar"></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="crt-container" id="mainTerminal" style="opacity: 0;">
+        <div class="crt-overlay"></div>
+        <div class="scanlines"></div>
+
+        <div class="terminal-wrapper">
+            <div class="terminal-header">
+                <span class="terminal-title">AEON PERSONNEL TERMINAL - TALIA</span>
+                <span class="terminal-status">[AKTIV]</span>
+            </div>
+
+            <div class="terminal-content" id="terminal">
+                <div id="output"></div>
+
+                <div class="input-line"><span class="prompt">TALIA@AEON:~$</span><input type="text" id="commandInput" class="command-input" autocomplete="off" spellcheck="false"><span class="input-mirror" id="inputMirror"></span></div>
+            </div>
+        </div>
+
+        <div class="vignette"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

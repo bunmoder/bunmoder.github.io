@@ -1,0 +1,34 @@
+{
+  "~": {
+    "files": [
+      "easter_eggs_spoilers.txt.md",
+      "readme.txt.md",
+      "secrets.txt.md"
+    ],
+    "directories": [
+      "media",
+      "personal",
+      "system"
+    ]
+  },
+  "~/media": {
+    "files": [
+      "playlist.m3u.md"
+    ],
+    "directories": []
+  },
+  "~/personal": {
+    "files": [
+      "diary.txt.md",
+      "what_this_is.txt.md"
+    ],
+    "directories": []
+  },
+  "~/system": {
+    "files": [
+      "memory.log.md",
+      "system.cfg.md"
+    ],
+    "directories": []
+  }
+}

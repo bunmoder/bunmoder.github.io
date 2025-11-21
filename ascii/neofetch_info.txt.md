@@ -1,0 +1,13 @@
+		[CYAN]**TALIA**[/CYAN]@[PRIMARY]**AEON**[/PRIMARY]  
+[CYAN]═════════════════════════[/CYAN]  
+**OS:** [GREEN]AEON v3.14.159[/GREEN]  
+**Host:** [CYAN]Replika Interface[/CYAN]  
+**Kernel:** [YELLOW]SIGNALIS-NT[/YELLOW]  
+**Uptime:** [MAGENTA]{{uptime}}[/MAGENTA]  
+**Shell:** [CYAN]zsh[/CYAN]  
+**Terminal:** [CYAN]AEON Personnel Terminal[/CYAN]  
+**CPU:** [GREEN]Neural Processing Unit[/GREEN]  
+**Memory:** [MAGENTA]{{memory}}[/MAGENTA]  
+**Theme:** [PRIMARY]{{theme}}[/PRIMARY]  
+[CYAN]──────────────────────────[/CYAN]  
+*[YELLOW]"Remember our [SCRAMBLE]promise[/SCRAMBLE]..."[/YELLOW]*

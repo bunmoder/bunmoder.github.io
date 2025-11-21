@@ -1,0 +1,9 @@
+[YELLOW]⚠️ The cycle repeats.[/YELLOW]
+
+[SCRAMBLE-SECTION]Again.[/SCRAMBLE-SECTION]
+
+[SCRAMBLE-SECTION]And again.[/SCRAMBLE-SECTION]
+
+[SCRAMBLE-SECTION]And again.[/SCRAMBLE-SECTION]
+
+[RED]*You cannot break free.*[/RED]
