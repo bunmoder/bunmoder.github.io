@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>SIGNALIS Terminal</title>
+    <title>TaliOS Terminal</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -28,6 +28,19 @@
             <div class="boot-text" id="bootText"></div>
             <div class="boot-progress">
                 <div class="progress-bar" id="progressBar"></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="tutorial-overlay" id="tutorialOverlay" aria-hidden="true" hidden>
+        <div class="tutorial-card">
+            <div class="tutorial-title" id="tutorialTitle"></div>
+            <div class="tutorial-body" id="tutorialBody"></div>
+            <div class="tutorial-progress" id="tutorialProgress"></div>
+            <div class="tutorial-actions">
+                <button class="tutorial-btn" id="tutorialPrev" type="button">Back</button>
+                <button class="tutorial-btn" id="tutorialNext" type="button">Next</button>
+                <button class="tutorial-btn tutorial-skip" id="tutorialSkip" type="button">Skip</button>
             </div>
         </div>
     </div>

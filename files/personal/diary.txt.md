@@ -1,17 +1,23 @@
-# [ENCRYPTED FILE]
+# [MAGENTA]ENCRYPTED DIARY FRAGMENT[/MAGENTA]
+
+[CYAN]═══════════════════════════════════════════════════════════[/CYAN]
 
 ```
 ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓
-▓▓▓  Some thoughts are meant   ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓
-▓▓▓  to remain private...      ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓
-▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓
+▓▓▓  soft thoughts, carefully kept                ▓▓▓
+▓▓▓  locked away but still warm                   ▓▓▓
+▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓
 ```
 
-But I can tell you this:
-- Every day is a chance to create something meaningful.
-- Every connection is a reminder that we're not alone.
-- Every story is a piece of someone's heart.
+[PRIMARY]three little reminders:[/PRIMARY]
+- every day is a chance to create something meaningful.
+- every connection is a reminder that we're not alone.
+- every story is a piece of someone's heart.
 
-Keep creating. Keep connecting. Keep being you.
+[DIM]keep creating. keep connecting. keep being you.[/DIM]
 
-*- Talia*
+[DIM]if you're that curious, peek at my thoughts on [CYAN][bunmoder](https://twitter.com/bunmoder)[/CYAN].[/DIM]
+
+[CYAN]───────────────────────────────────────────────────────────[/CYAN]
+
+[DIM]- talia[/DIM]

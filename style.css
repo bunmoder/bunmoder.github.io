@@ -647,11 +647,12 @@ a:hover {
 	color: var(--primary-color);
 	text-shadow: 0 0 10px var(--primary-color);
 	font-size: 14px;
-	min-height: 120px;
+	height: 260px;
 	text-align: left;
 	margin-bottom: 30px;
 	letter-spacing: 1px;
 	line-height: 1.8;
+	overflow: hidden;
 }
 
 .boot-text .boot-line {
@@ -715,6 +716,106 @@ a:hover {
 
 #mainTerminal {
 	transition: opacity 1.5s ease-in;
+}
+
+.tutorial-overlay {
+	position: fixed;
+	top: 0;
+	left: 0;
+	width: 100vw;
+	height: 100vh;
+	background: rgba(0, 0, 0, 0.75);
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	opacity: 0;
+	pointer-events: none;
+	transition: opacity 0.4s ease;
+	z-index: 10000;
+}
+
+.tutorial-overlay.active {
+	opacity: 1;
+	pointer-events: auto;
+}
+
+.tutorial-card {
+	background: var(--bg-secondary);
+	border: 2px solid var(--primary-color);
+	box-shadow: 0 0 25px var(--border-glow);
+	border-radius: 8px;
+	padding: 24px;
+	width: min(520px, 90vw);
+	color: var(--primary-color);
+	text-shadow: 0 0 5px var(--primary-color);
+}
+
+.tutorial-title {
+	font-size: 16px;
+	letter-spacing: 2px;
+	margin-bottom: 12px;
+	text-transform: uppercase;
+}
+
+.tutorial-body {
+	font-size: 15px;
+	line-height: 1.6;
+	margin-bottom: 16px;
+	color: var(--primary-color);
+}
+
+.tutorial-progress {
+	text-align: right;
+	color: var(--text-dim);
+	margin-bottom: 16px;
+	font-size: 13px;
+}
+
+.tutorial-actions {
+	display: flex;
+	gap: 10px;
+	justify-content: flex-end;
+	flex-wrap: wrap;
+}
+
+.tutorial-btn {
+	background: transparent;
+	border: 1px solid var(--primary-color);
+	color: var(--primary-color);
+	font-family: 'Share Tech Mono', monospace;
+	font-size: 13px;
+	padding: 6px 14px;
+	letter-spacing: 1px;
+	text-transform: uppercase;
+	cursor: pointer;
+	text-shadow: 0 0 5px var(--primary-color);
+	transition: all 0.2s ease;
+}
+
+.tutorial-btn:hover {
+	background: var(--border-glow);
+	color: var(--bg-color);
+}
+
+.tutorial-btn:disabled {
+	opacity: 0.5;
+	cursor: default;
+}
+
+.tutorial-btn:disabled:hover {
+	background: transparent;
+	color: var(--primary-color);
+}
+
+.tutorial-skip {
+	border-color: var(--warning-color);
+	color: var(--warning-color);
+	text-shadow: 0 0 5px var(--warning-color);
+}
+
+.tutorial-skip:hover {
+	background: var(--warning-color);
+	color: var(--bg-color);
 }
 
 /* Responsive */

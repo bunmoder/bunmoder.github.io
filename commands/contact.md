@@ -4,6 +4,7 @@
 
 **Discord:** [GREEN]@talia[/GREEN]
 **Twitter:** [@bunmoder](https://twitter.com/bunmoder)
+**Instagram:** [@bunmoder](https://www.instagram.com/bunmoder/)
 **AO3:** [bunmoder](https://archiveofourown.org/users/bunmoder)
 **Itch.io:** [bunmoder.itch.io](https://bunmoder.itch.io/)
 
